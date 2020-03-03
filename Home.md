@@ -1,4 +1,4 @@
-Welcome to the javayh-platform wiki!
+# Welcome to the javayh-platform wiki!
 
 <p align="center">
   <img src='https://img.shields.io/badge/license-Apache%202-borightgreen' alt='License'/>
