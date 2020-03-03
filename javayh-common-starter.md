@@ -8,7 +8,7 @@ javayh-common-starter是本项目的核心依赖
 
 这里一Demo案例为编写条件
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -36,7 +36,7 @@ javayh-common-starter是本项目的核心依赖
 
 这里与以往的SpringBoot项目有些差别，启动注解不在是SpringBootApplication而是@JavayhBootApplication，案例如下：
 
-```
+```java
 @JavayhBootApplication
 public class DemoApplication {
 
