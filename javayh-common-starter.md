@@ -1,7 +1,7 @@
 ## javayh-common-starter 说明
 
 javayh-common-starter是本项目的核心依赖
-@[toc]
+[toc]
 ## 一.使用方式
 
 ### 1.1 依赖引入
