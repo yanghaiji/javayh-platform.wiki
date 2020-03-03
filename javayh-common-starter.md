@@ -52,6 +52,85 @@ public class DemoApplication {
 
 包含了全局异常，Feign服务异常处理
 
+#### 1.3.1全局异常使用说明
+
+- 全局异常提供了相对的异常处理类：
+
+```java
+1.BaseException             基础异常
+2.ServiceException          服务处异常
+3.DataAccessException       数据库异常
+4.ControllerException       控制层异常
+5.BusinessException         参数异常
+```
+
+#### 1.3.2 基础使用
+
+- Service中使用自定义的异常处理为例：
+
+```java
+@Service
+public class DemoService {
+
+    public String getInstance(Integer num) {
+        if (num > 5){
+            throw new BaseException("服务次数超限");
+        }else if (num == 0){
+            throw new ServiceException("服务次数已用完");
+        }
+        return "欢迎使用！";
+    }
+}
+```
+
+- 返回前端
+
+```json
+{
+    "code": 0,
+    "msg": "服务次数超限",
+    "data": null
+}
+```
+
+- 日志记录
+
+这里采用的时log输出的方式，并未做入库处理,待完善
+
+#### 1.3.3 参数异常使用
+
+- BusinessException 使用注意事项
+
+  需要配合 **@RequestBody** **@Valid** 使用
+
+```java
+@PostMapping(value = "test")
+public R test(@RequestBody @Valid User user){
+   return R.ok(demoService.getInstance(0));
+}
+
+
+@Data
+public class User {
+    @NotBlank(message = "name is null")
+    private String name;
+    @NotBlank(message = "adder is null")
+    private String adder;
+}
+```
+
+- 返回前端
+
+```json
+{
+    "code": 0,
+    "msg": "name is null",
+    "data": null
+}
+```
+
+
+
 ### 1.4 一些常用的工具
 
 如：
