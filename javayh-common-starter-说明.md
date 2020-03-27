@@ -35,8 +35,9 @@ javayh-common-starter是本项目的核心依赖
 ### 1.2 启动类配置
 
 这里与以往的SpringBoot项目有些差别，启动注解不在是SpringBootApplication而是@JavayhBootApplication，案例如下：
-
+注：由于本项目开启了国际化语言切换，所以您必须添加@EnableAutoInternationalization来开启国际化处理
 ```java
+@EnableAutoInternationalization
 @JavayhBootApplication
 public class DemoApplication {
 
@@ -46,14 +47,27 @@ public class DemoApplication {
 }
 ```
 
-这里使用 @JavayhBootApplication ，会将服务自动注册到注册中心，还会提供全局异常处理机制！
+这里使用 @JavayhBootApplication ，会将服务自动注册到注册中心，还会SpringUtils
 
 ### 1.3 异常处理
 
 包含了全局异常，Feign服务异常处理
 
 #### 1.3.1全局异常使用说明
+- 开启全局异常处理
+在启动类添加@EnableAutoException
+```
+@EnableAutoException
+@EnableAutoInternationalization
+@JavayhBootApplication
+public class DemoApplication {
 
+    public static void main(String[] args) {
+        SpringApplication.run(DemoApplication.class,args);
+    }
+
+}
+```
 - 全局异常提供了相对的异常处理类：
 
 ```java
@@ -129,9 +143,7 @@ public class User {
 }
 ```
 
-
-
-### 1.4 一些常用的工具
+### 1.5 一些常用的工具
 
 如：
 
@@ -139,6 +151,7 @@ public class User {
 - RequestUtils
 - SpringUtils
 - ResultData
+- encrypt相关
 - ......
 
 ......未完待续......
