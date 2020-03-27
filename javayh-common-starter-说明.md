@@ -34,8 +34,10 @@ javayh-common-starter是本项目的核心依赖
 
 ### 1.2 启动类配置
 
-这里与以往的SpringBoot项目有些差别，启动注解不在是SpringBootApplication而是@JavayhBootApplication，案例如下：
+这里与以往的SpringBoot项目有些差别，启动注解不在是SpringBootApplication而是@JavayhBootApplication，
 注：由于本项目开启了国际化语言切换，所以您必须添加@EnableAutoInternationalization来开启国际化处理
+
+案例如下：
 ```java
 @EnableAutoInternationalization
 @JavayhBootApplication
