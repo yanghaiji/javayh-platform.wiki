@@ -1,4 +1,4 @@
-# Welcome to the javayh-platform wiki!
+#  javayh-platform
 
 <p align="center">
   <img src='https://img.shields.io/badge/license-Apache%202-borightgreen' alt='License'/>
@@ -8,7 +8,7 @@
 </p>
 
 #### 如果您觉得有帮助，请点右上角 "Star" 支持一下谢谢
-
+本项目处于开发阶段，想加入开发的小伙伴添加`微信:372787553 备注进群或者开发`
 ## 技术框架
 
 | 框架                   | 说明        | 版本               |
@@ -27,19 +27,25 @@
 ## 项目结构说明
 
 ```
-javayh-platform                 父工程
-├─javayh-demo                   测试区
-│  ├─javayh-demo-api
-│  ├─javayh-demo-common
-│  └─javayh-demo-feign
-├─javayh-route                  路由分发
-│  └─javayh-api-gateway         gateway
-└─javayh-starter                核心模块
-    ├─javayh-common-starter     内部支撑
-    ├─javayh-db-starter         关系型数据库
-    ├─javayh-nacos-starter      nacos依赖支持
-    ├─javayh-redis-starter      reids依赖支持
-    └─javayh-swagger-starter    Api文档支持
+javayh-platform                         父工程
+├─javayh-demo                           测试区
+│  ├─javayh-demo-api                    swagger
+│  ├─javayh-demo-common         
+│  ├─javayh-demo-config                 nacos 多环境配置
+│  ├─javayh-demo-mail                   mail模板
+│  └─javayh-demo-feign                  feign
+├─javayh-plugins                        插件
+│  ├─javayh-heartbeat-detection         服务心跳检测
+│  │  ├─javayh-heartbeat-server         心跳检测服务端
+│  └─ └─javayh-heartbeat-client         心跳检测客户端
+├─javayh-route                          路由分发
+│  └─javayh-api-gateway                 gateway
+└─javayh-starter                        核心模块
+│   ├─javayh-common-starter             内部支撑
+│   ├─javayh-db-starter                 关系型数据库
+│   ├─javayh-nacos-starter              nacos依赖支持
+│   ├─javayh-redis-starter              reids依赖支持
+│   ├─javayh-kafka-starter              kafka依赖支持
+│   ├─javayh-mail-starter               mail依赖支持
+└─  └─javayh-swagger-starter            Api文档支持
 ```
-
-本项目处于开发阶段，想加入开发的小伙伴添加`微信:372787553 备注进群或者开发`
