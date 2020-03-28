@@ -84,7 +84,26 @@ public class OperationLog {
 }
 
 ```
+### 1.4 统一日志输出
 
+提供了LogError 日志输出模板示例如下
+
+```
+    @Autowired(required = false)
+    private LogError logError;
+
+    @ApiOperation(value = "swagger测试", notes = "测试")
+    @GetMapping(value = "swagger")
+    public ResultData getSwagger(){
+        try {
+            Integer.valueOf("22m");
+            return ResultData.success();
+        } catch (NumberFormatException e) {
+            logError.logPrint("swagger",e.getStackTrace());
+            return ResultData.fail();
+        }
+    }
+```
 
 
 ......未完待续......
