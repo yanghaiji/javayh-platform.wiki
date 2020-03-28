@@ -6,7 +6,7 @@ javayh-log-starter 是项目日志处理的核心依赖
 
 ### 1.1 开启日志支持
 
-使用**@EnableLogging** 开启对日志的支持，如：
+使用 **@EnableLogging** 开启对日志的支持，如：
 
 ```java
 @EnableLogging
