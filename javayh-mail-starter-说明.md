@@ -16,7 +16,7 @@ javayh-mail-starter 是项目邮件处理的核心依赖
 ### 2. 开启邮件支持
 
 在启动类添加 **@EnableMail**  开启对邮件的支持
-
+在最新版本中,@EnableMail已经废弃，实现类自动注入
 ```
 @EnableMail
 @JavayhBootApplication
