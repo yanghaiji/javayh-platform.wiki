@@ -6,7 +6,7 @@ javayh-common-starter是本项目的核心依赖
 
 ### 1.1 依赖引入
 
-这里一Demo案例为编写条件
+这里以Demo案例为编写条件
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
