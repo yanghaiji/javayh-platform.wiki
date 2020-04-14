@@ -50,8 +50,9 @@ public class ApiApplication {
 
 ```
 启动项目进行api文档访问：ip:port/doc.html
-![swagger展示](doc/img/swagger.png)
+![swagger展示](img/swagger.png)
 
 关于swagger与gateway配置详情查看
 https://github.com/Dylan-haiji/javayh-platform/blob/master/javayh-route/javayh-api-gateway/src/main/resources/bootstrap.yml
+
 ......未完待续......
