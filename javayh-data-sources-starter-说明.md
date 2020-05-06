@@ -1,4 +1,4 @@
-## javayh-db-starter 使用说明
+## javayh-data-sources-starter 使用说明
 
 ##  1.依赖导入
 
@@ -19,7 +19,7 @@
     <dependencies>
         <dependency>
             <groupId>com.javayh</groupId>
-            <artifactId>javayh-db-starter</artifactId>
+            <artifactId>javayh-data-sources-starter</artifactId>
             <optional>true</optional>
         </dependency>
     </dependencies>

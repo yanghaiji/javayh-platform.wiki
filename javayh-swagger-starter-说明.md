@@ -50,6 +50,7 @@ public class ApiApplication {
 
 ```
 启动项目进行api文档访问：ip:port/doc.html
+
 ![swagger展示](img/swagger.png)
 
 关于swagger与gateway配置详情查看
